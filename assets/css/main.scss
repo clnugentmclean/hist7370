@@ -1,16 +1,8 @@
 ---
 ---
 
-@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600&display=swap");
-
-$sans-serif: "Source Sans Pro", -apple-system, BlinkMacSystemFont, sans-serif;
-
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
-
-body {
-  font-family: $sans-serif;
-}
 
 .dropdown {
   position: relative;
@@ -61,14 +53,12 @@ body {
 }
 
 .masthead .site-title {
-  font-family: $sans-serif;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
 
 .masthead__menu-item a {
-  font-family: $sans-serif;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.08em;
